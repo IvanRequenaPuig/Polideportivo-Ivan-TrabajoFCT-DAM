@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F7F7">
+
+    <LinearLayout
+        android:id="@+id/layoutRoot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Añadir Usuario"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#FF333333"
+            android:layout_marginBottom="24dp"
+            android:gravity="center" />
+
+        <ImageView
+            android:id="@+id/ivProfile"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginBottom="16dp"
+            android:src="@drawable/iconoanadirusuario"
+            android:background="@android:color/darker_gray"
+            android:scaleType="centerCrop"
+            android:contentDescription="Imagen de perfil" />
+
+        <Button
+            android:id="@+id/btnSelectPhoto"
+            android:text="Seleccionar Foto"
+            android:layout_marginBottom="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/etName"
+            android:hint="Nombre"
+            android:inputType="textPersonName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFEBEE"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etFirstSurname"
+            android:hint="Primer Apellido"
+            android:inputType="textPersonName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFEBEE"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etSecondSurname"
+            android:hint="Segundo Apellido"
+            android:inputType="textPersonName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFEBEE"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFEBEE"
+            android:layout_marginBottom="12dp" />
+
+        <Spinner
+            android:id="@+id/spinnerGender"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFEBEE"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etExperience"
+            android:hint="Años de experiencia"
+            android:inputType="number"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFEBEE"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnSaveUser"
+            android:text="Guardar Usuario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#488acc"
+            android:textColor="#fff" />
+    </LinearLayout>
+</ScrollView>

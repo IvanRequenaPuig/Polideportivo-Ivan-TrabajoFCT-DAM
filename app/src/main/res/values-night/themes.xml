@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema oscuro -->
+    <style name="Base.Theme.TrabajoFCT" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:colorBackground">#121212</item>
+        <item name="android:textColor">#81D4FA</item> <!-- Azul claro -->
+
+        <item name="colorPrimary">#81D4FA</item>
+        <item name="colorOnPrimary">#121212</item>
+    </style>
+
+    <style name="Theme.TrabajoFCT" parent="Base.Theme.TrabajoFCT" />
+</resources>

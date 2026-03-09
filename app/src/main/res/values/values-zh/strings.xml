@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FCT工作</string>
+    <string name="navigation_drawer_open">打开导航菜单</string>
+    <string name="navigation_drawer_close">关闭导航菜单</string>
+    <string name="ajustes_titulo">设置</string>
+    <string name="modo_oscuro">深色模式</string>
+    <string name="rotacion">旋转</string>
+    <string name="vibracion">振动</string>
+    <string name="notificaciones">通知</string>
+    <string name="barra_estado">状态栏</string>
+    <string name="modo_silencioso">静音模式</string>
+    <string name="restablecer_ajustes">重置设置</string>
+    <string name="idioma">语言</string>
+
+    <string-array name="idiomas_array">
+        <item>西班牙语</item>
+        <item>加泰罗尼亚语</item>
+        <item>英语</item>
+        <item>法语</item>
+        <item>德语</item>
+        <item>中文</item>
+    </string-array>
+</resources>

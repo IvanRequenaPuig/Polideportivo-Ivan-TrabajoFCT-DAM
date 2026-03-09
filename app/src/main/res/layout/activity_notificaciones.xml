@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Menú lateral de filtros -->
+    <LinearLayout
+        android:layout_width="120dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#F5F5F5"
+        android:paddingTop="16dp">
+
+        <TextView
+            android:id="@+id/btnRecibidos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recibidos"
+            android:padding="12dp"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:id="@+id/btnLeidos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Leídos"
+            android:padding="12dp"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:id="@+id/btnNoLeidos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No leídos"
+            android:padding="12dp"
+            android:textSize="16sp"/>
+    </LinearLayout>
+
+    <!-- Lista de notificaciones filtrada -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerNotificaciones"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:padding="8dp"/>
+</LinearLayout>

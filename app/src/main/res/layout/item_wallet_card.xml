@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/itemWalletCardRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@drawable/card_background">
+
+    <!-- Icono pequeño (VISA / Mastercard) -->
+    <ImageView
+        android:id="@+id/ivSmallIcon"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:visibility="gone"
+        android:contentDescription="@null" />
+
+    <!-- Número enmascarado (•••• •••• •••• 1234) -->
+    <TextView
+        android:id="@+id/txtNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="•••• •••• •••• 1234"
+        android:textSize="18sp"
+        android:textColor="@android:color/black"
+        android:visibility="gone"
+        android:layout_marginTop="8dp" />
+
+    <!-- Fecha de caducidad (MM/YY) -->
+    <TextView
+        android:id="@+id/txtExpiry"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MM/YY"
+        android:textSize="14sp"
+        android:textColor="@android:color/black"
+        android:visibility="gone"
+        android:layout_marginTop="4dp" />
+
+</LinearLayout>

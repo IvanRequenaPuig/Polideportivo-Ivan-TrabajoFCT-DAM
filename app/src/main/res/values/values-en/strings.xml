@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FCTWork</string>
+    <string name="navigation_drawer_open">Open navigation menu</string>
+    <string name="navigation_drawer_close">Close navigation menu</string>
+    <string name="ajustes_titulo">Settings</string>
+    <string name="modo_oscuro">Dark mode</string>
+    <string name="rotacion">Rotation</string>
+    <string name="vibracion">Vibration</string>
+    <string name="notificaciones">Notifications</string>
+    <string name="barra_estado">Status bar</string>
+    <string name="modo_silencioso">Silent mode</string>
+    <string name="restablecer_ajustes">Reset settings</string>
+    <string name="idioma">Language</string>
+
+    <string-array name="idiomas_array">
+        <item>Spanish</item>
+        <item>Catalan</item>
+        <item>English</item>
+        <item>French</item>
+        <item>German</item>
+        <item>Chinese</item>
+    </string-array>
+</resources>

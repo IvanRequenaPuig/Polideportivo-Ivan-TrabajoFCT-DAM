@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TravailFCT</string>
+    <string name="navigation_drawer_open">Ouvrir le menu de navigation</string>
+    <string name="navigation_drawer_close">Fermer le menu de navigation</string>
+    <string name="ajustes_titulo">Paramètres</string>
+    <string name="modo_oscuro">Mode sombre</string>
+    <string name="rotacion">Rotation</string>
+    <string name="vibracion">Vibration</string>
+    <string name="notificaciones">Notifications</string>
+    <string name="barra_estado">Barre d'état</string>
+    <string name="modo_silencioso">Mode silencieux</string>
+    <string name="restablecer_ajustes">Réinitialiser les paramètres</string>
+    <string name="idioma">Langue</string>
+
+    <string-array name="idiomas_array">
+        <item>Espagnol</item>
+        <item>Catalan</item>
+        <item>Anglais</item>
+        <item>Français</item>
+        <item>Allemand</item>
+        <item>Chinois</item>
+    </string-array>
+</resources>

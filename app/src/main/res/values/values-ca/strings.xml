@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TreballFCT</string>
+    <string name="navigation_drawer_open">Obrir menú de navegació</string>
+    <string name="navigation_drawer_close">Tancar menú de navegació</string>
+    <string name="ajustes_titulo">Configuració</string>
+    <string name="modo_oscuro">Mode fosc</string>
+    <string name="rotacion">Rotació</string>
+    <string name="vibracion">Vibració</string>
+    <string name="notificaciones">Notificacions</string>
+    <string name="barra_estado">Barra d'estat</string>
+    <string name="modo_silencioso">Mode silenciós</string>
+    <string name="restablecer_ajustes">Restablir configuració</string>
+    <string name="idioma">Idioma</string>
+
+    <string-array name="idiomas_array">
+        <item>Espanyol</item>
+        <item>Català</item>
+        <item>Anglès</item>
+        <item>Francès</item>
+        <item>Alemany</item>
+        <item>Xinès</item>
+    </string-array>
+</resources>

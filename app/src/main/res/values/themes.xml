@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.TrabajoFCT" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Personaliza tu tema claro aquí -->
+        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="android:textColor">#000000</item>
+
+        <!-- Si usas Material 3 y quieres personalizar colores principales -->
+        <item name="colorPrimary">#1976D2</item> <!-- Azul -->
+        <item name="colorOnPrimary">#FFFFFF</item>
+    </style>
+
+    <style name="Theme.TrabajoFCT" parent="Base.Theme.TrabajoFCT" />
+</resources>

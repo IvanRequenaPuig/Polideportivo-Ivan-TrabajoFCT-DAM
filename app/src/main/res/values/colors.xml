@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores existentes -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#FF2196F3</color>
+    <color name="brown">#FF795548</color>
+    <color name="red">#FFF44336</color>
+    <color name="green">#FF4CAF50</color>
+    <color name="purple">#FF9C27B0</color>
+    <color name="yellow">#FFFFEB3B</color>
+    <color name="teal">#FF03DAC5</color>
+    <color name="primary">#FF2196F3</color>    <!-- Añadido primary igual a tu blue -->
+    <color name="backgroundColor">?android:colorBackground</color>
+    <color name="textColor">?android:textColor</color>
+
+    <!-- Colores nuevos para el Wallet y los diálogos -->
+    <color name="amber_500">#FFC107</color>         <!-- Botón “Añadir a Wallet” -->
+    <color name="gray_600">#FF757575</color>        <!-- Texto secundario (caducidad, etc.) -->
+    <color name="black_overlay">#20000000</color>   <!-- Fondo semitransparente detrás de previews -->
+</resources>

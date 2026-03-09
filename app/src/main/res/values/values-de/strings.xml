@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FCTArbeit</string>
+    <string name="navigation_drawer_open">Navigationsmenü öffnen</string>
+    <string name="navigation_drawer_close">Navigationsmenü schließen</string>
+    <string name="ajustes_titulo">Einstellungen</string>
+    <string name="modo_oscuro">Dunkelmodus</string>
+    <string name="rotacion">Rotation</string>
+    <string name="vibracion">Vibration</string>
+    <string name="notificaciones">Benachrichtigungen</string>
+    <string name="barra_estado">Statusleiste</string>
+    <string name="modo_silencioso">Lautlosmodus</string>
+    <string name="restablecer_ajustes">Einstellungen zurücksetzen</string>
+    <string name="idioma">Sprache</string>
+
+    <string-array name="idiomas_array">
+        <item>Spanisch</item>
+        <item>Katalanisch</item>
+        <item>Englisch</item>
+        <item>Französisch</item>
+        <item>Deutsch</item>
+        <item>Chinesisch</item>
+    </string-array>
+</resources>

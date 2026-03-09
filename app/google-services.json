@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "878431480755",
+    "project_id": "trabajofct-54261",
+    "storage_bucket": "trabajofct-54261.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:878431480755:android:374517a3885fc2469339c6",
+        "android_client_info": {
+          "package_name": "com.netflix.trabajofct"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKh2kDNsYHoJFWoXMUGcZQCxNr1udMCSk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

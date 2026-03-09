@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/gb_item_comida"
+    android:orientation="horizontal"
+    android:layout_marginBottom="16dp"
+    android:padding="12dp"
+    android:clickable="true"
+    android:foreground="?attr/selectableItemBackground">
+
+    <!-- Imagen más grande -->
+    <ImageView
+        android:id="@+id/imgComida"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/placeholder"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/gb_item_comida"
+        android:padding="4dp" />
+
+    <!-- Contenedor de textos -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/txtNombre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre Platillo"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#222222" />
+
+        <TextView
+            android:id="@+id/txtDescripcion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Descripción breve"
+            android:textSize="16sp"
+            android:textColor="#666666"
+            android:layout_marginTop="6dp" />
+    </LinearLayout>
+</LinearLayout>

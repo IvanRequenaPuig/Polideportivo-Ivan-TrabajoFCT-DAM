@@ -1,0 +1,45 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#222"
+    android:padding="8dp"
+    android:gravity="center_vertical"
+    android:layout_margin="4dp">
+
+    <TextView
+        android:id="@+id/tvHora"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="07:15"
+        android:textColor="@android:color/white"
+        android:layout_marginEnd="8dp"/>
+
+    <TextView
+        android:id="@+id/tvSala"
+        android:layout_width="40dp"
+        android:layout_height="wrap_content"
+        android:text="S1"
+        android:gravity="center"
+        android:textColor="@android:color/white"
+        android:background="@color/red"
+        android:padding="4dp"
+        android:layout_marginEnd="8dp"/>
+
+    <TextView
+        android:id="@+id/tvNombre"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="CICLO INDOOR"
+        android:textColor="@android:color/white"/>
+
+    <ImageView
+        android:id="@+id/ivEstrella"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/estrellaseleccionada"
+        android:contentDescription="Favorito"
+        android:tint="@android:color/white"/>
+</LinearLayout>

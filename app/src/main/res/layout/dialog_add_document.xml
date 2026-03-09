@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/scrollAddDocument"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true"
+    android:padding="16dp"
+    android:background="?attr/colorSurface">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="8dp">
+
+        <!-- Título dinámico -->
+        <TextView
+            android:id="@+id/tvAddDocTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Añadir Documento"
+            android:textAppearance="?attr/textAppearanceHeadline6"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Campo para poner nombre personalizado del carnet -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilDocName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre del carnet (ej. Carnet moto)"
+            app:boxBackgroundMode="outline"
+            app:boxStrokeColor="@color/primary">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etDocName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Botón para elegir foto frontal del carnet -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPickFront"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Elegir foto frontal"
+            android:layout_marginTop="12dp" />
+
+        <!-- Preview de foto frontal -->
+        <ImageView
+            android:id="@+id/imgFrontPreview"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            android:layout_marginTop="8dp"
+            android:background="@color/gray_600" />
+
+        <!-- Botón para elegir foto trasera del carnet -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPickBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Elegir foto trasera"
+            android:layout_marginTop="12dp" />
+
+        <!-- Preview de foto trasera -->
+        <ImageView
+            android:id="@+id/imgBackPreview"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            android:layout_marginTop="8dp"
+            android:background="@color/gray_600" />
+
+        <!-- Botones Guardar / Cancelar -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSaveDoc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Guardar carnet"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@color/amber_500"
+            android:textColor="@color/white"
+            android:enabled="false" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCancelDoc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cancelar"
+            android:layout_marginTop="8dp" />
+    </LinearLayout>
+</ScrollView>

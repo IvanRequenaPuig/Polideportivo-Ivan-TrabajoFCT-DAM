@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Imagen de la pista -->
+        <ImageView
+            android:id="@+id/imagenPista"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop" />
+
+        <!-- Nombre de la pista -->
+        <TextView
+            android:id="@+id/nombrePista"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre de la Pista"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:paddingTop="12dp" />
+
+        <!-- Descripción de la pista -->
+        <TextView
+            android:id="@+id/descripcionPista"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Descripción completa de la pista"
+            android:textSize="20sp"
+            android:paddingTop="8dp" />
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"
+            android:background="#CCCCCC" />
+
+        <!-- Hora Caliente -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hora Caliente"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="#D32F2F" />
+
+        <TextView
+            android:id="@+id/horaCaliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="De 17:00 a 21:00 - Mayor demanda, tarifa elevada"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:paddingTop="4dp"
+            android:paddingBottom="8dp" />
+
+        <!-- Precio hora caliente -->
+        <TextView
+            android:id="@+id/precioCaliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Precio hora caliente: 20€"
+            android:textSize="18sp"
+            android:textColor="#D32F2F"
+            android:gravity="center"
+            android:paddingBottom="16dp" />
+
+        <!-- Hora Fría -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hora Fría"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="#1976D2" />
+
+        <TextView
+            android:id="@+id/horaFria"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="De 09:00 a 13:00 - Menor demanda, tarifa reducida"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:paddingTop="4dp"
+            android:paddingBottom="8dp" />
+
+        <!-- Precio hora fría -->
+        <TextView
+            android:id="@+id/precioFrio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Precio hora fría: 10€"
+            android:textSize="18sp"
+            android:textColor="#1976D2"
+            android:gravity="center"
+            android:paddingBottom="16dp" />
+
+        <!-- Leyenda adicional -->
+        <TextView
+            android:id="@+id/leyenda"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Consulta las tarifas o promociones vigentes según el horario"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:paddingTop="8dp"
+            android:paddingBottom="16dp"
+            android:textColor="#555555" />
+
+        <!-- Botón volver -->
+        <Button
+            android:id="@+id/btnVolver"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Volver"
+            android:layout_marginTop="24dp"
+            android:textSize="18sp" />
+    </LinearLayout>
+</ScrollView>

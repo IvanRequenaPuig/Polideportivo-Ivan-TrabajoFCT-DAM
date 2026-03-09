@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@android:color/white"
+    android:gravity="center_horizontal">
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/tituloTerminos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Términos y Condiciones"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:paddingBottom="24dp" />
+
+    <!-- Carta más grande -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:elevation="12dp"
+        app:cardCornerRadius="20dp"
+        app:cardBackgroundColor="@android:color/white"
+        android:layout_marginBottom="16dp">
+
+        <ScrollView
+            android:id="@+id/scrollView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#F5F5F5"
+            android:scrollbars="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- 1 -->
+                <TextView style="@style/TerminoItem" android:text="1. Aceptación de los Términos"/>
+                <TextView style="@style/TerminoDetalle" android:text="Al acceder y utilizar nuestros servicios, aceptas estos términos y condiciones en su totalidad."/>
+
+                <!-- 2 -->
+                <TextView style="@style/TerminoItem" android:text="2. Membresía"/>
+                <TextView style="@style/TerminoDetalle" android:text="La membresía es personal e intransferible. Nos reservamos el derecho de cancelar o suspender cualquier membresía que viole nuestras políticas."/>
+
+                <!-- 3 -->
+                <TextView style="@style/TerminoItem" android:text="3. Reservas y Cancelaciones"/>
+                <TextView style="@style/TerminoDetalle" android:text="Las reservas están sujetas a disponibilidad. Se puede cancelar hasta 24 horas antes sin cargo; tardías pueden generar cargos adicionales."/>
+
+                <!-- 4 -->
+                <TextView style="@style/TerminoItem" android:text="4. Pagos y Reembolsos"/>
+                <TextView style="@style/TerminoDetalle" android:text="Los pagos se procesan de forma segura. Los reembolsos se manejan según nuestra política de cancelación."/>
+
+                <!-- 5 -->
+                <TextView style="@style/TerminoItem" android:text="5. Uso de las Instalaciones"/>
+                <TextView style="@style/TerminoDetalle" android:text="Sigue las normas de seguridad y comportamiento; el uso inadecuado puede llevar a la suspensión del servicio."/>
+
+                <!-- 6 -->
+                <TextView style="@style/TerminoItem" android:text="6. Responsabilidad"/>
+                <TextView style="@style/TerminoDetalle" android:text="No nos hacemos responsables de lesiones o pérdidas de objetos personales. Participas bajo tu propio riesgo."/>
+
+                <!-- 7 -->
+                <TextView style="@style/TerminoItem" android:text="7. Privacidad y Datos Personales"/>
+                <TextView style="@style/TerminoDetalle" android:text="Protegemos tus datos según la normativa vigente. Consulta nuestra política de privacidad para más detalles."/>
+
+                <!-- 8 -->
+                <TextView style="@style/TerminoItem" android:text="8. Modificaciones de los Términos"/>
+                <TextView style="@style/TerminoDetalle" android:text="Nos reservamos el derecho de modificar estos términos con previo aviso; los cambios serán efectivos al publicarse."/>
+
+                <!-- 9 -->
+                <TextView style="@style/TerminoItem" android:text="9. Horarios de Atención"/>
+                <TextView style="@style/TerminoDetalle" android:text="Lunes a Viernes: 07:00–22:00. Sábados y Domingos: 08:00–20:00."/>
+
+                <!-- 10 -->
+                <TextView style="@style/TerminoItem" android:text="10. Código de Vestimenta"/>
+                <TextView style="@style/TerminoDetalle" android:text="Se requiere ropa deportiva y calzado adecuado; el calzado de calle no está permitido."/>
+
+                <!-- 11 -->
+                <TextView style="@style/TerminoItem" android:text="11. Seguro y Primeros Auxilios"/>
+                <TextView style="@style/TerminoDetalle" android:text="Disponemos de un seguro para usuarios y un puesto de primeros auxilios en recepción."/>
+
+                <!-- 12 -->
+                <TextView style="@style/TerminoItem" android:text="12. Normas de Higiene"/>
+                <TextView style="@style/TerminoDetalle" android:text="Dúchate tras usar la piscina o sauna y usa toalla en los accesorios del gimnasio."/>
+
+                <!-- 13 -->
+                <TextView style="@style/TerminoItem" android:text="13. Prohibiciones"/>
+                <TextView style="@style/TerminoDetalle" android:text="Prohibido fumar en todas las instalaciones, así como consumir bebidas alcohólicas o sustancias ilícitas."/>
+
+                <!-- 14 -->
+                <TextView style="@style/TerminoItem" android:text="14. Eventos y Clases"/>
+                <TextView style="@style/TerminoDetalle" android:text="Consulta el calendario de clases grupales y eventos deportivos en nuestra app o recepción."/>
+
+                <!-- 15 -->
+                <TextView style="@style/TerminoItem" android:text="15. Autoguardado de Sesión"/>
+                <TextView style="@style/TerminoDetalle" android:text="Puedes mantener tu sesión iniciada para acceder rápidamente la próxima vez."/>
+
+                <!-- 16 -->
+                <TextView style="@style/TerminoItem" android:text="16. Notificaciones"/>
+                <TextView style="@style/TerminoDetalle" android:text="Activa o desactiva las notificaciones para recibir alertas de reservas y promociones."/>
+
+                <!-- 17 -->
+                <TextView style="@style/TerminoItem" android:text="17. Modo Oscuro"/>
+                <TextView style="@style/TerminoDetalle" android:text="Ajusta la apariencia de la app para una visualización nocturna más cómoda."/>
+
+                <!-- 18 -->
+                <TextView style="@style/TerminoItem" android:text="18. Vibración"/>
+                <TextView style="@style/TerminoDetalle" android:text="Activa la vibración para recibir feedback táctil al interactuar con la app."/>
+
+                <!-- 19 -->
+                <TextView style="@style/TerminoItem" android:text="19. Uso de GPS"/>
+                <TextView style="@style/TerminoDetalle" android:text="Puedes permitir el uso de GPS para ver pistas y eventos cercanos."/>
+
+                <!-- 20 -->
+                <TextView style="@style/TerminoItem" android:text="20. Ahorro de Batería"/>
+                <TextView style="@style/TerminoDetalle" android:text="Activa el modo ahorro para reducir animaciones y refrescos en segundo plano."/>
+
+            </LinearLayout>
+        </ScrollView>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Botón fuera de la carta -->
+    <Button
+        android:id="@+id/btnAceptarContinuar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Aceptar y Continuar"
+        android:enabled="false"
+        android:backgroundTint="#4CAF50"
+        android:textColor="@android:color/white"
+        android:textSize="18sp" />
+
+</LinearLayout>

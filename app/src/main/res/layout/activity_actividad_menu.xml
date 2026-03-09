@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FAFAFA">
+
+    <!-- CATEGORÍAS -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:overScrollMode="never"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/categoriasLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp">
+
+            <!-- Botones estilo píldora -->
+            <Button
+                android:id="@+id/btnEntrantes"
+                style="@style/CategoriaPildora"
+                android:text="ENTRANTES"/>
+
+            <Button
+                android:id="@+id/btnEnsaladas"
+                style="@style/CategoriaPildora"
+                android:text="ENSALADAS"/>
+
+            <Button
+                android:id="@+id/btnBocadillo"
+                style="@style/CategoriaPildora"
+                android:text="BOCADILLOS"/>
+
+            <Button
+                android:id="@+id/btnBurgers"
+                style="@style/CategoriaPildora"
+                android:text="BURGERS"/>
+
+            <Button
+                android:id="@+id/btnCarnes"
+                style="@style/CategoriaPildora"
+                android:text="CARNES"/>
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- LISTA -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:overScrollMode="always"
+        android:background="#FAFAFA">
+
+        <LinearLayout
+            android:id="@+id/productosLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp"/>
+    </ScrollView>
+</LinearLayout>

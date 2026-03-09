@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- … tus items existentes … -->
+    <item android:id="@+id/nav_reservar"    android:title="Reservar Pista"      android:icon="@drawable/reserva"/>
+    <item android:id="@+id/nav_mis_pistas"  android:title="Mis Pistas"          android:icon="@drawable/pista"/>
+    <item android:id="@+id/nav_empleo"      android:title="Empleo"              android:icon="@drawable/solicitar"/>
+    <item android:id="@+id/nav_info"        android:title="Información Pistas"  android:icon="@drawable/info"/>
+    <item android:id="@+id/nav_ajustes"     android:title="Ajustes"             android:icon="@drawable/iconoajustes"/>
+    <item android:id="@+id/nav_shop"        android:title="Tienda"              android:icon="@drawable/iconotienda"/>
+    <item android:id="@+id/nav_wallet"      android:title="Cartera Digital"     android:icon="@drawable/iconowallet"/>
+    <item android:id="@+id/nav_agenda"      android:title="Agenda"              android:icon="@drawable/iconoagenda"/>
+    <item android:id="@+id/nav_menu"        android:title="Menú"                android:icon="@drawable/iconomenu" />
+    <item android:id="@+id/nav_soporte"     android:title="Soporte"             android:icon="@drawable/soporte"/>
+    <item android:id="@+id/nav_logout"      android:title="Cerrar Sesión"       android:icon="@drawable/iconocerrarsesion" />
+
+    <!-- Divisor gráfico -->
+    <item
+        android:id="@+id/nav_divider"
+        android:enabled="false"
+        android:actionLayout="@layout/nav_menu_divider" />
+
+    <!-- Header centrado y verde -->
+    <item
+        android:id="@+id/nav_section_social"
+        android:enabled="false"
+        android:actionLayout="@layout/nav_menu_section_header" />
+
+    <!-- Social group -->
+    <item android:id="@+id/nav_add_friend"   android:icon="@drawable/iconoanadiramigo"   android:title="Añadir Amigos"/>
+    <item android:id="@+id/nav_my_friends"   android:icon="@drawable/iconomisamigos"   android:title="Mis Amigos"/>
+    <item android:id="@+id/nav_add_user"     android:icon="@drawable/iconoanadirusuario"      android:title="Añadir Usuario"/>
+    <item android:id="@+id/nav_delete_user" android:icon="@drawable/iconoeliminarusuario" android:title="Eliminar Usuario"/>
+
+
+
+
+</menu>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="8dp">
+
+    <!-- Selector de días -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="8dp">
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/btnLunes"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="L"
+                android:layout_marginEnd="4dp"
+                android:background="@drawable/boton_dia_selector"
+                android:textColor="@android:color/white"/>
+
+            <Button
+                android:id="@+id/btnMartes"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="M"
+                android:layout_marginEnd="4dp"
+                android:background="@drawable/boton_dia_selector"
+                android:textColor="@android:color/white"/>
+
+            <Button
+                android:id="@+id/btnMiercoles"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="X"
+                android:layout_marginEnd="4dp"
+                android:background="@drawable/boton_dia_selector"
+                android:textColor="@android:color/white"/>
+
+            <Button
+                android:id="@+id/btnJueves"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="J"
+                android:layout_marginEnd="4dp"
+                android:background="@drawable/boton_dia_selector"
+                android:textColor="@android:color/white"/>
+
+            <Button
+                android:id="@+id/btnViernes"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="V"
+                android:layout_marginEnd="4dp"
+                android:background="@drawable/boton_dia_selector"
+                android:textColor="@android:color/white"/>
+
+            <Button
+                android:id="@+id/btnSabado"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="S"
+                android:layout_marginEnd="4dp"
+                android:background="@drawable/boton_dia_selector"
+                android:textColor="@android:color/white"/>
+
+            <Button
+                android:id="@+id/btnDomingo"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="D"
+                android:background="@drawable/boton_dia_selector"
+                android:textColor="@android:color/white"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Recycler View -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvTodas"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</LinearLayout>

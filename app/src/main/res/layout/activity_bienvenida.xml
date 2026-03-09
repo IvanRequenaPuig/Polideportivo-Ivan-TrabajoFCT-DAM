@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/layoutBienvenida"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFA726"
+    android:padding="24dp"
+    tools:context=".ActividadBienvenida">
+
+    <!-- Logo arriba del todo -->
+    <ImageView
+        android:id="@+id/logoImageView"
+        android:layout_width="350dp"
+        android:layout_height="350dp"
+        android:src="@drawable/logo"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp"
+        android:contentDescription="Logo del centro deportivo" />
+
+    <!-- Contenedor con título y subtítulo debajo del logo -->
+    <LinearLayout
+        android:id="@+id/contenedorCentral"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:layout_below="@id/logoImageView"
+        android:layout_marginTop="16dp">
+
+        <!-- Título -->
+        <TextView
+            android:id="@+id/tvTitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="POLIDEPORTIVO IVAN"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:fontFamily="@font/egyptian_regular"
+            android:layout_marginTop="150dp"
+            android:textAllCaps="true" />
+
+        <!-- Subtítulo -->
+        <TextView
+            android:id="@+id/tvWorkForIt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="WORK FOR IT"
+            android:textSize="22sp"
+            android:textColor="#FFFFFF"
+            android:fontFamily="@font/egyptian_regular"
+            android:layout_marginTop="8dp"
+            android:textAllCaps="true" />
+    </LinearLayout>
+
+    <!-- Botón abajo del todo -->
+    <Button
+        android:id="@+id/btnComencemos"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="COMENCEMOS"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:fontFamily="@font/egyptian_regular"
+        android:background="@drawable/rectangular_button"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="24dp"
+        android:textAllCaps="true" />
+</RelativeLayout>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <!-- Toolbar -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        style="@style/Widget.MaterialComponents.Toolbar.Primary"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/colorSurface"
+        android:title="Wallet"
+        android:titleTextColor="?attr/colorOnSurface"
+        app:navigationIcon="@drawable/iconoanadirwallet" />
+
+    <!-- Contenedor principal -->
+    <ScrollView
+        android:id="@+id/scrollViewWallet"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="?attr/actionBarSize"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/containerWallet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp" />
+    </ScrollView>
+
+    <!-- Botón “Eliminar Wallet” (sobre “Añadir a Wallet”) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonClearWallet"
+        style="@style/Widget.MaterialComponents.Button.Icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="80dp"
+        android:layout_marginEnd="16dp"
+        android:icon="@drawable/iconoeliminar"
+        android:iconTint="@color/white"
+        android:text="Eliminar Wallet"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/red"
+        app:layout_anchor="@+id/scrollViewWallet"
+        app:layout_anchorGravity="bottom|end" />
+
+    <!-- Botón “+ Añadir a Wallet” -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonAddToWallet"
+        style="@style/Widget.MaterialComponents.Button.Icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:icon="@drawable/iconoanadirwallet"
+        android:iconTint="@color/white"
+        android:text="Añadir a Wallet"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/amber_500"
+        app:layout_anchor="@id/scrollViewWallet"
+        app:layout_anchorGravity="bottom|end" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

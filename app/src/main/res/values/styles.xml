@@ -1,0 +1,55 @@
+<resources>
+    <!-- Tema Claro -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple</item>
+        <item name="colorPrimaryDark">@color/black</item>
+        <item name="colorAccent">@color/teal</item>
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+
+    <!-- Tema Oscuro -->
+    <style name="AppTheme_Dark" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/black</item>
+        <item name="colorPrimaryDark">@color/black</item>
+        <item name="colorAccent">@color/teal</item>
+        <item name="android:windowBackground">@color/black</item>
+    </style>
+
+    <style name="TerminoItem">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#222222</item>
+        <item name="android:paddingTop">12dp</item>
+    </style>
+
+    <!-- Descripción bajo cada término -->
+    <style name="TerminoDetalle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">#555555</item>
+        <item name="android:paddingTop">4dp</item>
+    </style>
+   <!-- Estilos botones Menu -->
+    <style name="CategoriaBoton">
+        <item name="android:layout_marginRight">8dp</item>
+        <item name="android:background">#FF9800</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="CategoriaPildora">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">32dp</item>
+        <item name="android:layout_marginEnd">8dp</item>
+        <item name="android:background">@drawable/bg_categoria_pildora</item>
+        <item name="android:paddingLeft">16dp</item>
+        <item name="android:paddingRight">16dp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+</resources>
